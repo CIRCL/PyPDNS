@@ -37,7 +37,7 @@ pdns = 'pypdns:main'
 docs = [ "sphinx (>=9.2.0) ; python_version >= \"3.13\"" ]
 
 [tool.poetry.group.dev.dependencies]
-mypy = "^2.4.1"
+mypy = "^2.5.0"
 types-requests = "^2.33.0.20261030"
 pytest = "^9.2.0"
 
